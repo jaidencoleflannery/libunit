@@ -31,7 +31,7 @@ static uint16_t lu_tests_total	= 0;
 	} while(0)
 
 static inline int lu_report(void) {
-	fprintf(stderr, "%d/%d tests passed.", (lu_tests_total - lu_tests_failed), lu_tests_total);
+	fprintf(stderr, "%d/%d tests passed.\n", (lu_tests_total - lu_tests_failed), lu_tests_total);
 	return (lu_tests_failed != 0);
 }
 
